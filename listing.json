@@ -1,0 +1,19 @@
+{
+  "name": "dsh-code-simplify",
+  "displayName": { "en": "Code Simplify", "zh": "代码减法" },
+  "tagline": {
+    "en": "Find dead weight in the code you just changed, and delete it safely.",
+    "zh": "只扫刚改动的代码，找出可化简的赘肉并安全删除"
+  },
+  "description": {
+    "en": "Scan only recent changes (git diff / staged / file / dir) for redundant if-return booleans, duplicate branches, unused imports, long functions and deep nesting. Reports file:line, estimated lines saved and risk; applies auto-fixes after a .bak backup and rolls back if tests fail. No config, no API key.",
+    "zh": "只扫最近改动（diff / staged / 文件 / 目录），报嵌套深度、长函数、重复分支、未用导入、if 返回 true/false 等，带 file:line、预计删行数和风险；应用前 .bak 备份，测试失败自动回滚。"
+  },
+  "tags": ["dsh", "refactor", "code-quality", "simplify", "cleanup"],
+  "tools": ["simplify_scan", "simplify_plan", "simplify_apply", "simplify_report"],
+  "commands": ["simplify"],
+  "install": "dsh plugin --profile web add dsh-code-simplify",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

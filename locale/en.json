@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code Simplify",
+    "description": "Find the dead weight in the code you just changed: redundant branches, unused imports, long functions and deep nesting. Applies safe fixes with backup and test-gated rollback. No config, no API key."
+  }
+}

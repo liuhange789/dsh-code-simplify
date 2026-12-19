@@ -1,0 +1,24 @@
+{
+  "name": "dsh-code-simplify",
+  "version": "0.1.0",
+  "description": "Find the dead weight in the code you just changed: redundant branches, unused imports, long functions and deep nesting. Applies safe fixes with backup and test-gated rollback. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "refactor", "code-quality", "simplify", "cleanup", "developer-tools"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "cordis.patch.yml", "locale", "README.md", "README.zh.md", "LICENSE", "listing.json"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/liuhange789/dsh-code-simplify.git" },
+  "homepage": "https://github.com/liuhange789/dsh-code-simplify#readme",
+  "bugs": { "url": "https://github.com/liuhange789/dsh-code-simplify/issues" },
+  "publishConfig": { "access": "public", "provenance": true }
+}
