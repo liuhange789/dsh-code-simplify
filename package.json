@@ -1,8 +1,8 @@
 {
   "name": "dsh-code-simplify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find the dead weight in the code you just changed: redundant branches, unused imports, long functions and deep nesting. Applies safe fixes with backup and test-gated rollback. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "refactor", "code-quality", "simplify", "cleanup", "developer-tools"],
+  "keywords": ["dsh", "dsh-plugin", "refactor", "code-quality", "simplify", "cleanup", "developer-tools","代码简化","重构","代码质量"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
